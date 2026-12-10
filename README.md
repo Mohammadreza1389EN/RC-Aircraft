@@ -82,3 +82,9 @@ This project is still under development, and this repository will be updated as 
 - `Test-Code/` – Experimental and testing code.
 - `Aircraft-Blueprints/` – Aircraft drawings, dimensions, and design plans.
 - `Images/` – Aircraft photos and construction details
+
+- ## More Information
+
+For more information about this project and my other works, visit my personal website:
+
+🌐 [asadidev.ir](https://asadidev.ir/rc-aircraft.html)
